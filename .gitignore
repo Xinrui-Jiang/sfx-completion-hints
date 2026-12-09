@@ -1,0 +1,17 @@
+runs/
+gen/
+eval/
+out/
+work/
+build_out/
+cdn/
+caption_cache/
+__pycache__/
+*.py[cod]
+*.ckpt
+*.pt
+*.wav
+*.npz
+.venv/
+*.key
+*.env

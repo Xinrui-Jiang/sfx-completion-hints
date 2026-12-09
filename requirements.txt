@@ -1,0 +1,12 @@
+# Python 3.11. Install PyTorch for your CUDA version and Stable Audio 3 first.
+torch==2.7.1
+torchaudio==2.7.1
+pytorch-lightning==2.5.5
+safetensors==0.8.0
+transformers==5.14.1
+numpy==2.4.6
+scipy==1.17.1
+soundfile==0.14.0
+librosa==0.11.0
+soxr==1.1.0
+mir_eval==0.8.2

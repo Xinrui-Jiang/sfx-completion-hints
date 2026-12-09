@@ -1,0 +1,7 @@
+# Packages for the scripts in data_pipeline. ffmpeg, wwiser.pyz and vgmstream-cli are installed separately.
+cdtb==1.2.0
+xxhash==3.5.0
+numpy==2.4.6
+scipy==1.17.1
+soundfile==0.14.0
+google-genai==2.14.0
